@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Book Hub - discover bestsellers, trending books and your next favourite read.">
+  <title>BOOK HUB | Read More. Grow More.</title>
+
+  <!-- Practical 8: Internal CSS -->
+  <style>
+    html { scroll-behavior: smooth; }
+    .hero-kicker { letter-spacing: 3px; }
+  </style>
+
+  <!-- Practical 8 and 9: External CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+
+  <!-- HEADER / NAVIGATION: Practical 1 and 3 -->
+  <header class="header">
+    <a class="logo" href="#top" aria-label="Book Hub home">
+      <span class="logo-icon">B</span>
+      <span>BOOK <b>HUB</b><small>READ MORE. GROW MORE.</small></span>
+    </a>
+    <nav class="nav">
+      <a href="#home">Home</a>
+      <a href="#genres">Categories</a>
+      <a href="#bestsellers">Bestsellers</a>
+      <a href="#catalogue">Explore Books</a>
+      <a href="#authors">Authors</a>
+      <a href="#join">Join</a>
+    </nav>
+    <a class="header-cta" href="#catalogue">Find a book <span>↗</span></a>
+  </header>
+
+  <main>
+    <!-- HERO / PROMOTIONAL VIDEO PANEL -->
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="hero-kicker">YOUR NEXT CHAPTER STARTS HERE</p>
+        <h1>Fall in love<br>with <em>reading.</em></h1>
+        <p class="hero-description">Discover stories that stay with you, ideas that shape you, and worlds you never knew existed.</p>
+        <div class="hero-actions">
+          <a class="btn btn-dark" href="#catalogue">Explore collection <span>→</span></a>
+          <a class="text-link" href="#genres">Browse categories</a>
+        </div>
+        <div class="hero-proof">
+          <div class="proof-avatars"><span>📚</span><span>✨</span><span>♡</span></div>
+          <p><b>One hub. Endless stories.</b><br><small>Find your next favourite read.</small></p>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-sticker">A WORLD<br>OF WORDS <span>✳</span></div>
+        <div class="hero-book book-back"><span>THE ART OF<br>IMAGINATION</span></div>
+        <div class="hero-book book-mid"><span>stories<br>that matter</span></div>
+        <div class="hero-book book-front"><span>BOOK<br>YOUR<br>ESCAPE</span></div>
+        <div class="hero-orbit orbit-one"></div>
+        <div class="hero-orbit orbit-two"></div>
+        <p class="hero-visual-caption">TURN THE PAGE. CHANGE YOUR WORLD.</p>
+      </div>
+    </section>
+
+    <div class="ticker" aria-label="Book Hub motto">
+      <span>READ MORE</span><i>✳</i><span>GROW MORE</span><i>✳</i><span>DISCOVER MORE</span><i>✳</i><span>READ MORE</span><i>✳</i><span>GROW MORE</span>
+    </div>
+
+    <!-- GENRES / PRACTICAL 5: Lists -->
+    <section class="section genres-section" id="genres">
+      <div class="section-top">
+        <div><p class="eyebrow">PICK YOUR NEXT ADVENTURE</p><h2>Explore by <em>genre.</em></h2></div>
+        <p class="section-intro">From page-turning thrillers to feel-good stories, there is a shelf for every mood.</p>
+      </div>
+      <div class="genre-grid">
+        <button class="genre-tile tile-lilac" data-genre="Fantasy"><span>✦</span><b>Fantasy</b><small>Magic & other worlds</small></button>
+        <button class="genre-tile tile-peach" data-genre="Romance"><span>♡</span><b>Romance</b><small>Love & relationships</small></button>
+        <button class="genre-tile tile-blue" data-genre="Mystery"><span>⌕</span><b>Mystery & Thriller</b><small>Clues & plot twists</small></button>
+        <button class="genre-tile tile-green" data-genre="Self-help"><span>↗</span><b>Self-help</b><small>Learn & level up</small></button>
+        <button class="genre-tile tile-yellow" data-genre="Classics"><span>❧</span><b>Classics</b><small>Timeless literature</small></button>
+        <button class="genre-tile tile-pink" data-genre="Non-fiction"><span>◎</span><b>Non-fiction</b><small>Real stories & ideas</small></button>
+        <button class="genre-tile tile-orange" data-genre="Indian Writing"><span>✺</span><b>Indian Writing</b><small>Voices closer to home</small></button>
+        <button class="genre-tile tile-grey" data-genre="Young Adult"><span>☾</span><b>Young Adult</b><small>Coming-of-age reads</small></button>
+      </div>
+    </section>
+
+    <!-- BESTSELLERS -->
+    <section class="section feature-section" id="bestsellers">
+      <div class="section-top">
+        <div><p class="eyebrow">READERS' FAVOURITES</p><h2>Book Hub <em>bestsellers.</em></h2></div>
+        <a class="under-link" href="#catalogue">See the full collection ↗</a>
+      </div>
+      <div class="feature-row">
+        <article class="feature-card feature-dark">
+          <div><span class="feature-label">THE MUST-READ LIST</span><h3>Stories everyone<br>is talking about.</h3><p>Popular picks, timeless favourites and books worth sharing.</p><a href="#catalogue">Shop reader favourites →</a></div>
+          <div class="feature-emoji">📚</div>
+        </article>
+        <article class="feature-card feature-lime">
+          <div><span class="feature-label">A LITTLE INSPIRATION</span><h3>Small pages.<br>Big changes.</h3><p>Find ideas that help you learn, reflect and grow.</p><a href="#catalogue" data-preset="Self-help">Explore self-growth →</a></div>
+          <div class="feature-emoji">🌱</div>
+        </article>
+      </div>
+    </section>
+
+    <!-- CATALOGUE: cards, images, author/year/price -->
+    <section class="section catalogue-section" id="catalogue">
+      <div class="section-top">
+        <div><p class="eyebrow">THE BOOK HUB LIBRARY</p><h2>Find your <em>next read.</em></h2></div>
+        <p class="section-intro">Search books, explore authors and filter the collection by genre.</p>
+      </div>
+
+      <form class="filter-panel" id="filterForm">
+        <div class="search-wrap"><span>⌕</span><input id="searchInput" type="search" placeholder="Search title, author or keyword..." aria-label="Search books"></div>
+        <select id="genreFilter" aria-label="Filter by genre">
+          <option value="all">All genres</option>
+          <option>Fantasy</option><option>Romance</option><option>Mystery</option>
+          <option>Thriller</option><option>Classics</option><option>Self-help</option>
+          <option>Non-fiction</option><option>Indian Writing</option><option>Young Adult</option>
+          <option>Science Fiction</option><option>Historical Fiction</option>
+        </select>
+        <select id="authorFilter" aria-label="Filter by author"><option value="all">All authors</option></select>
+        <select id="sortFilter" aria-label="Sort books">
+          <option value="featured">Sort: Featured</option>
+          <option value="price-low">Price: Low to high</option>
+          <option value="price-high">Price: High to low</option>
+          <option value="year-new">Publication: Newest</option>
+          <option value="year-old">Publication: Oldest</option>
+          <option value="title">Title: A to Z</option>
+        </select>
+        <button class="reset-btn" type="button" id="resetFilters">Reset</button>
+      </form>
+      <div class="catalogue-meta"><p id="resultCount">Showing all books</p><p class="price-note">*Sample prices in INR for project display only.</p></div>
+      <div class="book-grid" id="bookGrid"></div>
+      <p class="empty-state" id="emptyState" hidden>No books found. Try another search or category.</p>
+    </section>
+
+    <!-- AUTHOR SPOTLIGHT -->
+    <section class="section authors-section" id="authors">
+      <div class="section-top">
+        <div><p class="eyebrow">THE MINDS BEHIND THE MAGIC</p><h2>Meet the <em>authors.</em></h2></div>
+        <p class="section-intro">Discover the writers behind some of the world's most-loved stories.</p>
+      </div>
+      <div class="author-grid">
+        <div class="author-card"><div class="author-avatar avatar-one">JA</div><b>Jane Austen</b><small>Classics · Romance</small></div>
+        <div class="author-card"><div class="author-avatar avatar-two">AC</div><b>Agatha Christie</b><small>Mystery · Crime</small></div>
+        <div class="author-card"><div class="author-avatar avatar-three">JC</div><b>James Clear</b><small>Self-help</small></div>
+        <div class="author-card"><div class="author-avatar avatar-four">RK</div><b>R. K. Narayan</b><small>Indian Literature</small></div>
+        <div class="author-card"><div class="author-avatar avatar-five">JT</div><b>J. R. R. Tolkien</b><small>Fantasy</small></div>
+        <div class="author-card"><div class="author-avatar avatar-six">CH</div><b>Colleen Hoover</b><small>Romance · Fiction</small></div>
+      </div>
+    </section>
+
+    <!-- VIDEO / PRACTICAL 6: HTML video -->
+    <section class="video-section">
+      <div class="video-poster">
+        <div class="video-copy">
+          <p class="eyebrow">A MESSAGE FOR EVERY READER</p>
+          <h2>Read More.<br><em>Grow More.</em></h2>
+          <p>Every book opens a door. Every page helps you grow.</p>
+          <a href="#catalogue" class="btn btn-light">Find your next chapter ↗</a>
+        </div>
+        <div class="video-book-art"><div class="open-book"><span>READ</span><span>GROW</span></div><span class="sparkle s1">✦</span><span class="sparkle s2">✧</span><span class="sparkle s3">✳</span></div>
+      </div>
+      <p class="video-caption">BOOK HUB — WHERE EVERY PAGE TAKES YOU SOMEWHERE.</p>
+    </section>
+
+    <!-- AUDIO: original Web Audio focus chime -->
+    <section class="section audio-section" id="focus-audio">
+      <div class="audio-card">
+        <div class="audio-icon">♫</div>
+        <div class="audio-copy"><p class="eyebrow">A MOMENT OF CALM</p><h2>Press play. <em>Enter focus mode.</em></h2><p>A gentle, original bookish chime to begin your reading session. No song or external audio file needed.</p></div>
+        <button class="play-button" id="playChime" type="button"><span>▶</span> Play focus chime</button>
+        <p class="audio-status" id="audioStatus" aria-live="polite">Ready when you are.</p>
+      </div>
+    </section>
+
+    <!-- FORM: Practical 7 -->
+    <section class="section join-section" id="join">
+      <div class="join-copy"><p class="eyebrow">LET'S MAKE READING A HABIT</p><h2>Join the <em>Book Hub</em> community.</h2><p>Tell us what you love to read and get a personalised reading suggestion.</p></div>
+      <form class="join-form" action="#" method="get">
+        <label for="readerName">Your name</label><input id="readerName" name="name" type="text" placeholder="Enter your name" required>
+        <label for="readerEmail">Email address</label><input id="readerEmail" name="email" type="email" placeholder="you@example.com" required>
+        <label for="favouriteGenre">Favourite genre</label>
+        <select id="favouriteGenre" name="genre"><option>Fantasy</option><option>Romance</option><option>Mystery</option><option>Self-help</option><option>Classics</option><option>Non-fiction</option></select>
+        <label class="check-line"><input type="checkbox" name="updates" value="yes"> Send me book recommendations and reading updates.</label>
+        <button class="btn btn-dark" type="submit">Join Book Hub →</button>
+      </form>
+    </section>
+
+    <!-- PRACTICAL 5: table -->
+    <section class="section quick-guide">
+      <div class="section-top"><div><p class="eyebrow">A QUICK READING GUIDE</p><h2>Choose your <em>mood.</em></h2></div></div>
+      <div class="table-scroll"><table>
+        <tr><th>If you feel like...</th><th>Try this genre</th><th>Start with</th></tr>
+        <tr><td>Solving a puzzle</td><td>Mystery</td><td>And Then There Were None</td></tr>
+        <tr><td>Escaping reality</td><td>Fantasy</td><td>The Hobbit</td></tr>
+        <tr><td>Learning something new</td><td>Non-fiction</td><td>Atomic Habits</td></tr>
+        <tr><td>Feeling all the emotions</td><td>Romance</td><td>It Ends with Us</td></tr>
+      </table></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="logo footer-logo" href="#top"><span class="logo-icon">B</span><span>BOOK <b>HUB</b><small>READ MORE. GROW MORE.</small></span></a>
+    <p>Made for curious minds and lifelong readers. &copy; 2026 BOOK HUB.</p>
+    <a href="#top">Back to top ↑</a>
+  </footer>
+
+  <!-- Practical 6: External links and book cover images are included in the catalogue cards. -->
+  <script>
+    // Book data: title, author, genre, publication year, sample INR price, ISBN and badge.
+    const books = [
+      {title:"Harry Potter and the Philosopher's Stone",author:"J.K. Rowling",genre:"Fantasy",year:1997,price:399,isbn:"9780747532699",badge:"Reader favourite"},
+      {title:"The Hobbit",author:"J.R.R. Tolkien",genre:"Fantasy",year:1937,price:349,isbn:"9780547928227",badge:"Classic fantasy"},
+      {title:"The Lord of the Rings",author:"J.R.R. Tolkien",genre:"Fantasy",year:1954,price:699,isbn:"9780618640157",badge:"Epic fantasy"},
+      {title:"The Silent Patient",author:"Alex Michaelides",genre:"Mystery",year:2019,price:299,isbn:"9781250301697",badge:"Page-turner"},
+      {title:"And Then There Were None",author:"Agatha Christie",genre:"Mystery",year:1939,price:249,isbn:"9780062073488",badge:"Bestseller"},
+      {title:"Murder on the Orient Express",author:"Agatha Christie",genre:"Mystery",year:1934,price:279,isbn:"9780062693662",badge:"Crime classic"},
+      {title:"The Da Vinci Code",author:"Dan Brown",genre:"Thriller",year:2003,price:399,isbn:"9780307474278",badge:"Popular thriller"},
+      {title:"Gone Girl",author:"Gillian Flynn",genre:"Thriller",year:2012,price:349,isbn:"9780307588371",badge:"Twisty read"},
+      {title:"Pride and Prejudice",author:"Jane Austen",genre:"Romance",year:1813,price:199,isbn:"9780141439518",badge:"Timeless classic"},
+      {title:"It Ends with Us",author:"Colleen Hoover",genre:"Romance",year:2016,price:349,isbn:"9781501110368",badge:"Trending read"},
+      {title:"The Fault in Our Stars",author:"John Green",genre:"Young Adult",year:2012,price:299,isbn:"9780525478812",badge:"Loved by readers"},
+      {title:"The Hunger Games",author:"Suzanne Collins",genre:"Young Adult",year:2008,price:399,isbn:"9780439023481",badge:"Dystopian favourite"},
+      {title:"Atomic Habits",author:"James Clear",genre:"Self-help",year:2018,price:499,isbn:"9780735211292",badge:"Bestseller"},
+      {title:"The Psychology of Money",author:"Morgan Housel",genre:"Non-fiction",year:2020,price:299,isbn:"9780857197689",badge:"Popular pick"},
+      {title:"Ikigai",author:"Héctor García & Francesc Miralles",genre:"Self-help",year:2016,price:299,isbn:"9780143130727",badge:"Feel-good read"},
+      {title:"Sapiens",author:"Yuval Noah Harari",genre:"Non-fiction",year:2011,price:499,isbn:"9780099590088",badge:"Thought-provoking"},
+      {title:"The Alchemist",author:"Paulo Coelho",genre:"Fiction",year:1988,price:249,isbn:"9780062315007",badge:"International favourite"},
+      {title:"The Great Gatsby",author:"F. Scott Fitzgerald",genre:"Classics",year:1925,price:199,isbn:"9780743273565",badge:"Literary classic"},
+      {title:"To Kill a Mockingbird",author:"Harper Lee",genre:"Classics",year:1960,price:299,isbn:"9780060935467",badge:"Award-winning classic"},
+      {title:"1984",author:"George Orwell",genre:"Science Fiction",year:1949,price:199,isbn:"9780451524935",badge:"Modern classic"},
+      {title:"The God of Small Things",author:"Arundhati Roy",genre:"Indian Writing",year:1997,price:299,isbn:"9780006550686",badge:"Booker Prize winner"},
+      {title:"Malgudi Days",author:"R. K. Narayan",genre:"Indian Writing",year:1943,price:249,isbn:"9788185986005",badge:"Indian classic"},
+      {title:"The Blue Umbrella",author:"Ruskin Bond",genre:"Indian Writing",year:1980,price:149,isbn:"9788171673407",badge:"A lovely short read"},
+      {title:"The Midnight Library",author:"Matt Haig",genre:"Fiction",year:2020,price:399,isbn:"9780525559474",badge:"Trending"}
+    ];
+
+    const grid = document.getElementById("bookGrid");
+    const searchInput = document.getElementById("searchInput");
+    const genreFilter = document.getElementById("genreFilter");
+    const authorFilter = document.getElementById("authorFilter");
+    const sortFilter = document.getElementById("sortFilter");
+    const resultCount = document.getElementById("resultCount");
+    const emptyState = document.getElementById("emptyState");
+
+    // Fill author dropdown from the book collection.
+    [...new Set(books.map(book => book.author))].sort().forEach(author => {
+      const option = document.createElement("option");
+      option.value = author;
+      option.textContent = author;
+      authorFilter.appendChild(option);
+    });
+
+    function renderBooks() {
+      const term = searchInput.value.trim().toLowerCase();
+      const genre = genreFilter.value;
+      const author = authorFilter.value;
+      let filtered = books.filter(book => {
+        const matchesText = (book.title + " " + book.author + " " + book.genre).toLowerCase().includes(term);
+        const matchesGenre = genre === "all" || book.genre === genre || (genre === "Mystery" && book.genre === "Thriller");
+        const matchesAuthor = author === "all" || book.author === author;
+        return matchesText && matchesGenre && matchesAuthor;
+      });
+
+      if (sortFilter.value === "price-low") filtered.sort((a,b) => a.price-b.price);
+      if (sortFilter.value === "price-high") filtered.sort((a,b) => b.price-a.price);
+      if (sortFilter.value === "year-new") filtered.sort((a,b) => b.year-a.year);
+      if (sortFilter.value === "year-old") filtered.sort((a,b) => a.year-b.year);
+      if (sortFilter.value === "title") filtered.sort((a,b) => a.title.localeCompare(b.title));
+
+      grid.innerHTML = filtered.map(book => `
+        <article class="book-card">
+          <div class="cover-wrap">
+            <img src="https://covers.openlibrary.org/b/isbn/${book.isbn}-L.jpg"
+                 alt="Cover of ${book.title}" loading="lazy"
+                 onerror="this.onerror=null;this.src='https://placehold.co/300x440/f0e8df/554b47?text=Book+Cover';">
+            <span class="book-badge">${book.badge}</span>
+          </div>
+          <div class="book-info">
+            <span class="book-genre">${book.genre}</span>
+            <h3>${book.title}</h3>
+            <p class="book-author">by ${book.author}</p>
+            <div class="book-meta"><span>Published: <b>${book.year}</b></span><strong>₹${book.price}</strong></div>
+            <a class="book-link" href="https://openlibrary.org/isbn/${book.isbn}" target="_blank" rel="noopener">Read more ↗</a>
+          </div>
+        </article>`).join("");
+
+      resultCount.textContent = `Showing ${filtered.length} of ${books.length} books`;
+      emptyState.hidden = filtered.length !== 0;
+    }
+
+    [searchInput, genreFilter, authorFilter, sortFilter].forEach(control => {
+      control.addEventListener(control.tagName === "INPUT" ? "input" : "change", renderBooks);
+    });
+    document.getElementById("resetFilters").addEventListener("click", () => {
+      searchInput.value = "";
+      genreFilter.value = "all";
+      authorFilter.value = "all";
+      sortFilter.value = "featured";
+      renderBooks();
+    });
+    document.querySelectorAll(".genre-tile").forEach(tile => {
+      tile.addEventListener("click", () => {
+        genreFilter.value = tile.dataset.genre;
+        searchInput.value = "";
+        renderBooks();
+        document.getElementById("catalogue").scrollIntoView({behavior:"smooth"});
+      });
+    });
+    document.querySelectorAll("[data-preset]").forEach(link => {
+      link.addEventListener("click", () => {
+        genreFilter.value = link.dataset.preset;
+        renderBooks();
+      });
+    });
+    renderBooks();
+
+    // Original focus chime: generated with Web Audio API after the user taps Play.
+    document.getElementById("playChime").addEventListener("click", () => {
+      const AudioContext = window.AudioContext || window.webkitAudioContext;
+      const status = document.getElementById("audioStatus");
+      if (!AudioContext) {
+        status.textContent = "Audio is not supported by this browser.";
+        return;
+      }
+      const context = new AudioContext();
+      const notes = [523.25, 659.25, 783.99, 1046.5];
+      notes.forEach((frequency, index) => {
+        const oscillator = context.createOscillator();
+        const gain = context.createGain();
+        oscillator.type = "sine";
+        oscillator.frequency.value = frequency;
+        const start = context.currentTime + index * 0.22;
+        gain.gain.setValueAtTime(0.0001, start);
+        gain.gain.exponentialRampToValueAtTime(0.16, start + 0.03);
+        gain.gain.exponentialRampToValueAtTime(0.0001, start + 0.65);
+        oscillator.connect(gain);
+        gain.connect(context.destination);
+        oscillator.start(start);
+        oscillator.stop(start + 0.7);
+      });
+      status.textContent = "Your reading focus chime is playing. Happy reading!";
+      setTimeout(() => context.close(), 1800);
+    });
+  </script>
+</body>
+</html>
